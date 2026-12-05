@@ -3,7 +3,7 @@ module.exports = ({ env }) => ({
 		'@tailwindcss/postcss': {},
 		'postcss-nested': {},
 		cssnano: env === 'production' ? { 
-			preset: [ 'default', { discardComments: { removeAll: true } } ]
+			options: { discardComments: { removeAll: true } }
 		} : false
   }
 })
